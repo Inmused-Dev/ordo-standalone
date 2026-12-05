@@ -1,9 +1,16 @@
 [
   {
+    "title": "Sunday 6 December — Advent 2",
+    "date": "2026",
+    "group": "sunday",
+    "href": "liturgies/2026-12-06-holy-communion-advent-2.html"
+  },
+  {
     "title": "Sunday 29 November — Advent 1",
     "date": "2026",
     "group": "sunday",
-    "href": "liturgies/2026-11-29-holy-communion-advent-1.html"
+    "href": "liturgies/2026-11-29-holy-communion-advent-1.html",
+    "archived": true
   },
   {
     "title": "Sunday 22 November — Christ the King",
