@@ -1,0 +1,929 @@
+{
+ "slug": "2026-12-11-funeral-rose-alkemade",
+ "index": {
+  "title": "Funeral — Rose Alkemade",
+  "date": "Friday 11 December 2026",
+  "group": "pastoral"
+ },
+ "pages": [
+  {
+   "label": "Cover",
+   "blocks": [
+    {
+     "type": "title",
+     "kicker": "St Aidan’s Anglican Church Strathmore",
+     "eyebrow": "Funeral Service",
+     "title": "Rose Alkemade",
+     "subtitle": "13 September 1961 — 28 November 2026"
+    },
+    {
+     "type": "spacer",
+     "height": 26
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Friday 11 December 2026 · 2:00pm",
+      "St Aidan’s Anglican Church, 20 Williamson Ave, Strathmore",
+      "Rev Glen Wesley"
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Gathering",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Gathering in God’s Name"
+    },
+    {
+     "type": "h2",
+     "text": "Gathering in God’s Name"
+    },
+    {
+     "type": "h3",
+     "text": "Opening Music"
+    },
+    {
+     "type": "worktitle",
+     "text": "Be Thou My Vision",
+     "sub": "Audrey Assad"
+    },
+    {
+     "type": "rubric",
+     "text": "Enter with family after the first verse."
+    },
+    {
+     "type": "h3",
+     "text": "The Greeting"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We are gathered in the name of the Father, the Son and the Holy Spirit.",
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Jesus said: I am the resurrection and the life. Whoever believes in me will live, even though they die."
+     ]
+    },
+    {
+     "type": "worktitle",
+     "text": "John 11:25",
+     "sub": "CEB"
+    },
+    {
+     "type": "h3",
+     "text": "Welcome"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We are gathered here today to honour and remember Rose Alkemade."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "She was a wife, a mother, a grandmother, a sister,",
+      "a member of this parish, a neighbour and a friend.",
+      "We welcome all who are here at St Aidan’s,",
+      "and all who are joining us online,",
+      "wherever you are watching from."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Today we come to give thanks for Rose’s life,",
+      "to say goodbye with love and respect,",
+      "to commend her to God’s care,",
+      "and to support one another in our grief."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Rose’s story now rests within God’s larger story of love and hope."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We gather trusting that every person is created in the image of God,",
+      "and that the love and goodness shared in a life do not disappear with physical death.",
+      "Rose’s memory is a blessing, and we entrust her now to the mercy of God."
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Symbols of Faith",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Gathering in God’s Name"
+    },
+    {
+     "type": "h2",
+     "text": "Symbols of Faith"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Rose shared in the Christian faith.",
+      "These symbols of that faith are placed here with her."
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "The Cross"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The cross was an instrument of execution that Christians have made a sign of love stronger than death. It reminds us that in Jesus, God shares our suffering and our dying."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Christ died and rose again.",
+      "Death is not the last word.",
+      [
+       "The cross is the sign of our hope.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "The Candle"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Since the first Easter, Christians have lit candles as a sign of the risen Christ among them. The light first given at Rose’s baptism burns again today, holding her whole life within it."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "This flame burns in our grief and points us toward life.",
+      [
+       "Christ is the light of the world.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "The Bible"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The Bible tells the story of God’s faithfulness to people across thousands of years. It holds the promises Rose trusted, and the words the church has spoken over the dying and the grieving for generations."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Here we find words that hold us when our own words fail.",
+      [
+       "In these pages, God speaks.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Water"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Water is the sign of baptism, through which a person is welcomed into the family of God. It speaks of cleansing, new life and a belonging that death cannot undo."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "In that water, she was joined to Christ in his dying and his rising.",
+      [
+       "This water recalls Rose’s baptism.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Opening Prayer",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Gathering in God’s Name"
+    },
+    {
+     "type": "h2",
+     "text": "Opening Prayer"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "God of compassion and hope,",
+      "you hold all life in your care.",
+      "Be close to us now as we gather in grief and in love."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Give us strength to face this day,",
+      "gentleness with one another,",
+      "and trust in your promise of life beyond death."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We entrust ourselves,",
+      "and Rose whom we love, into your mercy,",
+      {
+       "segments": [
+        [
+         "through Jesus Christ our Lord. ",
+         ""
+        ],
+        [
+         "Amen.",
+         "all"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Eulogies"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Peter, Robert and Paul"
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Isaiah 25",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Word and Prayer"
+    },
+    {
+     "type": "h2",
+     "text": "Word and Prayer"
+    },
+    {
+     "type": "h3",
+     "text": "First Reading — Isaiah 25:6–9"
+    },
+    {
+     "type": "rubric",
+     "text": "Read by [READER – TBC]"
+    },
+    {
+     "type": "rubric",
+     "text": "A reading from the prophet Isaiah"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "On this mountain,",
+      "the Lord of heavenly forces will prepare for all peoples",
+      "a rich feast, a feast of choice wines,",
+      "of select foods rich in flavour,",
+      "of choice wines well refined."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "He will swallow up on this mountain the veil that is veiling all peoples,",
+      "the shroud enshrouding all nations.",
+      "He will swallow up death forever."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The Lord God will wipe tears from every face;",
+      "he will remove his people’s disgrace from off the whole earth,",
+      "for the Lord has spoken."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "They will say on that day,",
+      "“Look! This is our God,",
+      "for whom we have waited—",
+      "and he has saved us!"
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "This is the Lord, for whom we have waited;",
+      "let’s be glad and rejoice in his salvation!”"
+     ]
+    },
+    {
+     "type": "worktitle",
+     "text": "Isaiah 25:6–9",
+     "sub": "CEB",
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Matthew 5",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Word and Prayer"
+    },
+    {
+     "type": "h3",
+     "text": "Second Reading — Matthew 5:1–10"
+    },
+    {
+     "type": "rubric",
+     "text": "A reading of the Good News according to Matthew"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Jesus saw the crowds, he went up the mountain, and after he sat down, his disciples came to him. And he began to speak and taught them, saying:"
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "“Blessed are the poor in spirit, for theirs is the kingdom of heaven.",
+      "“Blessed are those who mourn, for they will be comforted.",
+      "“Blessed are the meek, for they will inherit the earth.",
+      "“Blessed are those who hunger and thirst for righteousness, for they will be filled.",
+      "“Blessed are the merciful, for they will receive mercy.",
+      "“Blessed are the pure in heart, for they will see God.",
+      "“Blessed are the peacemakers, for they will be called children of God.",
+      "“Blessed are those who are persecuted for the sake of righteousness, for theirs is the kingdom of heaven."
+     ]
+    },
+    {
+     "type": "worktitle",
+     "text": "Matthew 5:1–10"
+    },
+    {
+     "type": "h3",
+     "text": "Sermon"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Rev Glen Wesley"
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Prayers",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Word and Prayer"
+    },
+    {
+     "type": "h2",
+     "text": "Prayers"
+    },
+    {
+     "type": "rubric",
+     "text": "Read by Rev Glen"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Let us now gather our thoughts in prayer."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Eternal God,",
+      "our days are precious and our lives are held in your hands."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We thank you for Rose —",
+      "for love given and received,",
+      "for her faith and her family,",
+      "for all she built and carried and shared,",
+      "and for all she has meant to us."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We thank you that she now rests in your peace.",
+      "We pray for those who grieve today:",
+      "for Peter, her husband,",
+      "for Paul and Tora,",
+      "for Robert and Bianca, and for Owen,",
+      "for her sisters, Mary, Daisy and Amy,",
+      "and for all who mourn her passing."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Surround them with love,",
+      "patience and quiet strength."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We give thanks that Rose is gathered now",
+      "with her parents, Robert Saydab and Singawan Delwasen,",
+      "and with all those she loved and lost before her,",
+      "into the communion of your saints, where love is not divided and nothing is lost."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "God of mercy,",
+      "be near to all who feel loss, regret or unfinished words.",
+      "Heal memories that carry pain.",
+      "Strengthen us to live well the days we are given,",
+      "and to walk in the way of love."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Entrusting Rose, and ourselves, into your hands,",
+      "and rejoicing in our communion with all your faithful people,",
+      "we offer these prayers through Jesus Christ our Saviour.",
+      [
+       "Amen.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "The Lord’s Prayer",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Word and Prayer"
+    },
+    {
+     "type": "h2",
+     "text": "The Lord’s Prayer"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "So let us pray as Jesus taught us:"
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Our Father in heaven,",
+       "all"
+      ],
+      [
+       "hallowed be your name,",
+       "all"
+      ],
+      [
+       "your kingdom come,",
+       "all"
+      ],
+      [
+       "your will be done,",
+       "all"
+      ],
+      [
+       "on earth as in heaven.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Give us today our daily bread.",
+       "all"
+      ],
+      [
+       "Forgive us our sins",
+       "all"
+      ],
+      [
+       "as we forgive those who sin against us.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Save us from the time of trial",
+       "all"
+      ],
+      [
+       "and deliver us from evil.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "For the kingdom, the power and the glory are yours,",
+       "all"
+      ],
+      [
+       "now and forever.",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "The Farewell",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "The Farewell"
+    },
+    {
+     "type": "h2",
+     "text": "The Farewell"
+    },
+    {
+     "type": "h3",
+     "text": "Celebrating Rose’s Life"
+    },
+    {
+     "type": "rubric",
+     "text": "Photo tribute"
+    },
+    {
+     "type": "worktitle",
+     "text": "The Luckiest (Piano Version)",
+     "sub": "The Chillest"
+    },
+    {
+     "type": "h3",
+     "text": "Thank You & Announcements"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Thanks on behalf of the family",
+      "Refreshments: Peter and Rose’s home",
+      "Acknowledge those watching online",
+      "The committal will take place at the hearse; all are welcome to gather outside"
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Commendation",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "The Farewell"
+    },
+    {
+     "type": "h2",
+     "text": "The Commendation"
+    },
+    {
+     "type": "rubric",
+     "text": "All stand."
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Let us now be still as we entrust Rose to God,",
+      "recalling the mercy that has held her all her life",
+      "and the promise that holds her now."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Creator God,",
+      "you formed Rose in love and breathed life into her."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Nothing that you have made is forgotten by you.",
+      "Your saving love is made known in Jesus Christ,",
+      "who passed through death and opened the way to life."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "In that love, mistakes are forgiven,",
+      "wounds are healed,",
+      "and all that is broken is gathered into grace."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "In that love, hold her now.",
+      "Your Holy Spirit surrounds us in our grief",
+      "and carries us when words and strength fail."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "So, trusting in this love, mercy and faithfulness,",
+      "into your hands, O God,",
+      "we commend your servant Rose."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Receive her into your eternal keeping."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Hold also those who grieve.",
+      "Where hearts are broken, be their comfort;",
+      "where words fail, be their peace.",
+      "Gather us all, in your time,",
+      "into the joy of your kingdom;",
+      {
+       "segments": [
+        [
+         "through Jesus Christ our Lord. ",
+         ""
+        ],
+        [
+         "Amen.",
+         "all"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Final Music"
+    },
+    {
+     "type": "worktitle",
+     "text": "How Great Thou Art",
+     "sub": "Bethel Music and Garett & Kate"
+    },
+    {
+     "type": "rubric",
+     "text": "Fade out once all have left."
+    },
+    {
+     "type": "rubric",
+     "text": "The coffin is carried out to the hearse. All follow.",
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Committal",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Committal at the Hearse"
+    },
+    {
+     "type": "h2",
+     "text": "Committal at the Hearse"
+    },
+    {
+     "type": "rubric",
+     "text": "Rose is placed in the hearse. Family and friends gather around. Rev Glen stands at the rear of the hearse."
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Paul said: Whether we live or whether we die,",
+      "we belong to the Lord."
+     ]
+    },
+    {
+     "type": "worktitle",
+     "text": "Romans 14:8"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "God of all consolation,",
+      "you hold us in life and in death.",
+      "As we let Rose go from among us,",
+      "keep us close to you and to one another,",
+      "and give us your peace;",
+      {
+       "segments": [
+        [
+         "through Jesus Christ our Lord. ",
+         ""
+        ],
+        [
+         "Amen.",
+         "all"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "rubric",
+     "text": "Rev Glen places a hand on the coffin."
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Rose’s body has carried her faithfully —",
+      "through marriage and motherhood,",
+      "through work and faith and love,",
+      "into this moment of rest."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We receive it with love",
+      "and commit it now with hope to be cremated —",
+      "earth to earth, ashes to ashes, dust to dust —",
+      "trusting her to the hands that made her."
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Song of Simeon"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Now, Lord, you let your servant go in peace:",
+      {
+       "text": "your word has been fulfilled.",
+       "indent": 1
+      },
+      "My own eyes have seen the salvation",
+      {
+       "text": "which you have prepared in the sight of every people:",
+       "indent": 1
+      },
+      "a light to reveal you to the nations",
+      {
+       "text": "and the glory of your people Israel.",
+       "indent": 1
+      }
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Glory to the Father, and to the Son,",
+      {
+       "text": "and to the Holy Spirit:",
+       "indent": 1
+      },
+      "as it was in the beginning, is now,",
+      {
+       "segments": [
+        [
+         "and will be for ever. ",
+         ""
+        ],
+        [
+         "Amen.",
+         "all"
+        ]
+       ],
+       "indent": 1
+      }
+     ]
+    },
+    {
+     "type": "worktitle",
+     "text": "Nunc Dimittis, Luke 2:29–32",
+     "sub": "ELLC",
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Blessing",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Committal at the Hearse"
+    },
+    {
+     "type": "h2",
+     "text": "Blessing & Dismissal"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The God who breathed life into Rose",
+      "holds her in death as in life.",
+      "Nothing that love has touched is lost."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "So go from this place carrying Rose with you —",
+      "her love, her faith, her stories."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "And may the God who formed you hold you,",
+      "the Christ who walks with you strengthen you,",
+      "and the Spirit who breathes life into all things sustain you in the days ahead."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "And the blessing of God almighty,",
+      "the Father, the Son, and the Holy Spirit,",
+      "be among you and remain with you always.",
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Go in peace!"
+     ],
+     "margin": "0"
+    }
+   ]
+  }
+ ]
+}
