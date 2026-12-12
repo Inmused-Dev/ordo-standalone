@@ -1,15 +1,23 @@
 [
   {
+    "title": "Sunday 13 December — Advent 3",
+    "date": "2026",
+    "group": "sunday",
+    "href": "liturgies/2026-12-13-holy-communion-advent-3.html"
+  },
+  {
     "title": "Funeral — Rose Alkemade",
     "date": "Friday 11 December 2026",
     "group": "pastoral",
-    "href": "liturgies/2026-12-11-funeral-rose-alkemade.html"
+    "href": "liturgies/2026-12-11-funeral-rose-alkemade.html",
+    "archived": true
   },
   {
     "title": "Sunday 6 December — Advent 2",
     "date": "2026",
     "group": "sunday",
-    "href": "liturgies/2026-12-06-holy-communion-advent-2.html"
+    "href": "liturgies/2026-12-06-holy-communion-advent-2.html",
+    "archived": true
   },
   {
     "title": "Sunday 29 November — Advent 1",

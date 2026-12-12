@@ -1,0 +1,1676 @@
+{
+ "slug": "2026-12-13-holy-communion-advent-3",
+ "index": {
+  "title": "Sunday 13 December — Advent 3",
+  "date": "2026",
+  "group": "sunday"
+ },
+ "pages": [
+  {
+   "label": "Holy Communion",
+   "blocks": [
+    {
+     "type": "title",
+     "kicker": "St Aidan’s Anglican Church Strathmore",
+     "eyebrow": "Third Sunday of Advent · Year B · Purple",
+     "title": "Holy Communion",
+     "subtitle": "Sunday 13 December 2026"
+    },
+    {
+     "type": "spacer",
+     "height": 26
+    },
+    {
+     "type": "lines",
+     "margin": "0",
+     "lines": [
+      "Liturgy theme — Advent 3 · The Witness",
+      "Readings — Isaiah 61:1–4, 8–11 · John 1:6–8, 19–28"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Gathering Hymn",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Gathering Hymn"
+    },
+    {
+     "type": "h2",
+     "text": "Hail to the Lord’s Anointed"
+    },
+    {
+     "type": "rubric",
+     "text": "TIS 275 · verse 3 omitted",
+     "margin": "16px 0 22px"
+    },
+    {
+     "type": "hymn",
+     "verses": [
+      [
+       "Hail to the Lord’s anointed,",
+       "great David’s greater Son",
+       "hail, in the time appointed,",
+       "his reign on earth begun!",
+       "He comes to break oppression,",
+       "to let the captive free,",
+       "and take away transgression,",
+       "and rule in equity."
+      ],
+      [
+       "He comes with help and mercy",
+       "to those who suffer wrong,",
+       "to raise the poor and needy,",
+       "and bid the weak be strong,",
+       "to give them songs for sighing,",
+       "their darkness turn to light,",
+       "whose souls condemned and dying",
+       "were precious in his sight."
+      ],
+      [
+       "Kings shall fall down before him,",
+       "and gold and incense bring;",
+       "all nations shall adore him,",
+       "his praise all people sing;",
+       "to him shall prayer unceasing",
+       "and daily vows ascend;",
+       "his kingdom still increasing,",
+       "a kingdom without end."
+      ],
+      [
+       "O’er every foe victorious,",
+       "he on his throne shall rest,",
+       "from age to age more glorious,",
+       "all blessing and all-blest.",
+       "The tide of time shall never",
+       "his covenant remove;",
+       "his name shall stand forever,",
+       "that name to us is love."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Gathering",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Gathering in God’s Name"
+    },
+    {
+     "type": "h2",
+     "text": "Greeting"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We are gathered in the name",
+      "of Christ, for whom we wait.",
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The Lord be with you",
+      [
+       "And also with you",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Welcome & Introduction"
+    },
+    {
+     "type": "h3",
+     "text": "Call to Worship"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We worship with Christians near and far,",
+      [
+       "waiting together for the coming of Christ.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "God’s word is for all of us.",
+      [
+       "May it be a lamp to our feet",
+       "all"
+      ],
+      [
+       "and a light to our path.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Christ, for whom we wait,",
+      "speak to us",
+      "that we may hear you at the door.",
+      [
+       "Move among us",
+       "all"
+      ],
+      [
+       "that we may behold your coming glory.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Receive our prayers",
+      [
+       "that we may learn to wait",
+       "all"
+      ],
+      [
+       "with hope and courage.",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Lighting the Advent Wreath"
+    },
+    {
+     "type": "rubric",
+     "text": "The first, second and third candles are lit."
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "God of joy,",
+      "as we light this third candle",
+      "we rejoice that the light is coming.",
+      "Make us witnesses,",
+      "glad to point beyond ourselves",
+      "to Christ, the true light.",
+      "Come, Lord Jesus.",
+      [
+       "Come, Lord Jesus.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Receiving God’s Mercy",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Receiving God’s Mercy"
+    },
+    {
+     "type": "h2",
+     "text": "Invitation to Confession"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "In Advent we wait for the One",
+      "who comes to set all things right."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Trusting in God’s mercy,",
+      "let us bring to God the times",
+      "we have slept when we should have watched,",
+      "kept silent when we should have spoken,",
+      "and made ourselves the centre",
+      "when we should have pointed to Christ."
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Confession"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Loving God,",
+       "all"
+      ],
+      [
+       "we admit that we have done wrong:",
+       "all"
+      ],
+      [
+       "in our thoughts, words, and actions.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Please forgive us.",
+       "all"
+      ],
+      [
+       "Help us to change,",
+       "all"
+      ],
+      [
+       "and guide us in the future.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Help us to live justly,",
+       "all"
+      ],
+      [
+       "to show mercy,",
+       "all"
+      ],
+      [
+       "and to walk humbly with you.",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Absolution"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "God, who comes to meet us in the night,",
+      "forgives you and sets you free.",
+      "Christ, the dawn from on high,",
+      "wakes you to new life",
+      "and makes a way where there was none.",
+      "The Holy Spirit makes room in you for love,",
+      "that you may welcome Christ when he comes.",
+      [
+       "Amen.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Giving Praise",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Gathering in God’s Name"
+    },
+    {
+     "type": "h2",
+     "text": "Giving Praise"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We give thanks to you, faithful God,",
+      [
+       "for you keep watch over your world",
+       "all"
+      ],
+      [
+       "and never grow weary.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "You spoke through the prophets,",
+      [
+       "comforting your people in exile",
+       "all"
+      ],
+      [
+       "and making a way in the wilderness.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "In Jesus you came among us,",
+      "light shining in the darkness,",
+      [
+       "and you will come again",
+       "all"
+      ],
+      [
+       "to make all things new.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "By your Spirit you keep us awake in hope",
+      [
+       "and make room in us for your love.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We give you thanks and praise,",
+      [
+       "now and always. Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Prayer of the Day"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "God of joy,",
+      "your servant John was not the light but came to bear witness to it:",
+      "free us from the burden of being our own saviours,",
+      "and make our lives point gladly to Christ, the true light;",
+      "through Jesus Christ our Lord.",
+      [
+       "Amen.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Isaiah 61:1–4",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Bible and Teaching"
+    },
+    {
+     "type": "h2",
+     "text": "Readings"
+    },
+    {
+     "type": "rubric",
+     "text": "Readings are from the Common English Bible.",
+     "margin": "16px 0 0"
+    },
+    {
+     "type": "worktitle",
+     "text": "Isaiah 61:1–4, 8–11",
+     "margin": "22px 0 18px",
+     "sub": "First reading"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "A reading from the prophet Isaiah."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The Lord God’s spirit is upon me,",
+      "because the Lord has anointed me.",
+      "He has sent me",
+      "to bring good news to the poor,",
+      "to bind up the brokenhearted,",
+      "to proclaim release for captives,",
+      "and liberation for prisoners,",
+      "to proclaim the year of the Lord’s favor",
+      "and a day of vindication for our God,",
+      "to comfort all who mourn,",
+      "to provide for Zion’s mourners,",
+      "to give them a crown in place of ashes,",
+      "oil of joy in place of mourning,",
+      "a mantle of praise in place of discouragement."
+     ]
+    },
+    {
+     "type": "lines",
+     "margin": "0",
+     "lines": [
+      "They will be called Oaks of Righteousness,",
+      "planted by the Lord to glorify himself.",
+      "They will rebuild the ancient ruins;",
+      "they will restore formerly deserted places;",
+      "they will renew ruined cities,",
+      "places deserted in generations past."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Isaiah 61:8–11",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Bible and Teaching"
+    },
+    {
+     "type": "worktitle",
+     "text": "Isaiah 61:8–11",
+     "margin": "0 0 18px",
+     "sub": "First reading, continued"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "I, the Lord, love justice;",
+      "I hate robbery and dishonesty.",
+      "I will faithfully give them their wage,",
+      "and make with them an enduring covenant.",
+      "Their offspring will be known among the nations,",
+      "and their descendants among the peoples.",
+      "All who see them will recognize",
+      "that they are a people blessed by the Lord."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "I surely rejoice in the Lord;",
+      "my heart is joyful because of my God,",
+      "because he has clothed me with clothes of victory,",
+      "wrapped me in a robe of righteousness",
+      "like a bridegroom in a priestly crown,",
+      "and like a bride adorned in jewelry.",
+      "As the earth puts out its growth,",
+      "and as a garden grows its seeds,",
+      "so the Lord God will grow righteousness and praise before all the nations."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "This is the word of the Lord",
+      [
+       "Thanks be to God",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Gospel",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Bible and Teaching"
+    },
+    {
+     "type": "h2",
+     "text": "Gospel"
+    },
+    {
+     "type": "worktitle",
+     "text": "John 1:6–8, 19–28",
+     "margin": "22px 0 18px"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      {
+       "segments": [
+        [
+         "Alleluia! ",
+         ""
+        ],
+        [
+         "Alleluia!",
+         "all"
+        ]
+       ]
+      },
+      {
+       "segments": [
+        [
+         "The Lord God’s spirit is upon me, because the Lord has anointed me. ",
+         ""
+        ],
+        [
+         "Alleluia!",
+         "all"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The Lord be with you",
+      [
+       "And also with you",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "A reading from the Good News of Jesus Christ according to John.",
+      [
+       "Glory to you Lord Jesus Christ",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "A man named John was sent from God. He came as a witness to testify concerning the light, so that through him everyone would believe in the light. He himself wasn’t the light, but his mission was to testify concerning the light.",
+      "This is John’s testimony when the Jewish leaders in Jerusalem sent priests and Levites to ask him, “Who are you?”",
+      "John confessed (he didn’t deny but confessed), “I’m not the Christ.”",
+      "They asked him, “Then who are you? Are you Elijah?”",
+      "John said, “I’m not.”",
+      "“Are you the prophet?”",
+      "John answered, “No.”"
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Gospel, continued",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Bible and Teaching"
+    },
+    {
+     "type": "worktitle",
+     "text": "John 1:6–8, 19–28",
+     "margin": "0 0 18px",
+     "sub": "Gospel, continued"
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "They asked, “Who are you? We need to give an answer to those who sent us. What do you say about yourself?”",
+      "John replied,"
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "“I am a voice crying out in the wilderness,",
+      "Make the Lord’s path straight,",
+      "just as the prophet Isaiah said.”"
+     ]
+    },
+    {
+     "type": "prose",
+     "paragraphs": [
+      "Those sent by the Pharisees asked, “Why do you baptize if you aren’t the Christ, nor Elijah, nor the prophet?”",
+      "John answered, “I baptize with water. Someone greater stands among you, whom you don’t recognize. He comes after me, but I’m not worthy to untie his sandal straps.” This encounter took place across the Jordan in Bethany where John was baptizing."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "This is the good news of the Lord",
+      [
+       "Praise to you Lord Jesus Christ",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Sermon",
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Affirmation",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Ministry of the Word"
+    },
+    {
+     "type": "h2",
+     "text": "Affirmation"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "We believe in God the Father,",
+       "all"
+      ],
+      [
+       "whose love gives room for creation,",
+       "all"
+      ],
+      [
+       "whose mercy restores all,",
+       "all"
+      ],
+      [
+       "and whose promise holds creation fast.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "We believe in Christ,",
+       "all"
+      ],
+      [
+       "through whom all creation is made—",
+       "all"
+      ],
+      [
+       "the Word made flesh,",
+       "all"
+      ],
+      [
+       "friend of the outcast,",
+       "all"
+      ],
+      [
+       "light in the darkness,",
+       "all"
+      ],
+      [
+       "risen and true.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "We believe in the Spirit",
+       "all"
+      ],
+      [
+       "who moves among us,",
+       "all"
+      ],
+      [
+       "who brings life to dust,",
+       "all"
+      ],
+      [
+       "stirs courage,",
+       "all"
+      ],
+      [
+       "kindles compassion,",
+       "all"
+      ],
+      [
+       "and weaves us into one.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "We believe the Church is a living body,",
+       "all"
+      ],
+      [
+       "open to all,",
+       "all"
+      ],
+      [
+       "rooted in grace,",
+       "all"
+      ],
+      [
+       "and sent to serve in love.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "This is our faith,",
+       "all"
+      ],
+      [
+       "our calling,",
+       "all"
+      ],
+      [
+       "our love.",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Prayers & Peace",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Prayers and Peace"
+    },
+    {
+     "type": "h2",
+     "text": "Intercessions"
+    },
+    {
+     "type": "rubric",
+     "text": "Led by the intercessor. Everyone responds to each petition with:"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Lord in your mercy",
+      [
+       "Hear our prayer",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Prayer for St Aidan’s"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "God of Mission,",
+       "all"
+      ],
+      [
+       "you call us to share your love.",
+       "all"
+      ],
+      [
+       "Send your Holy Spirit to guide us",
+       "all"
+      ],
+      [
+       "in deepening our discipleship,",
+       "all"
+      ],
+      [
+       "in welcoming everyone,",
+       "all"
+      ],
+      [
+       "and in sharing your love with courage.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Help St Aidan’s grow",
+       "all"
+      ],
+      [
+       "in faith, diversity,",
+       "all"
+      ],
+      [
+       "and service to our community.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Conclusion to Prayers"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Loving God, you hear our prayers.",
+      [
+       "By your Spirit,",
+       "all"
+      ],
+      [
+       "guide us to live with open hearts,",
+       "all"
+      ],
+      [
+       "trusting in your presence",
+       "all"
+      ],
+      [
+       "and grace,",
+       "all"
+      ],
+      [
+       "through Jesus Christ our Lord.",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Greeting of Peace"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We are the body of Christ",
+      [
+       "His Spirit is with us",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The peace of the Lord be with you",
+      [
+       "And also with you",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Offertory Hymn",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Offertory Hymn"
+    },
+    {
+     "type": "h2",
+     "text": "On Jordan’s Bank"
+    },
+    {
+     "type": "rubric",
+     "text": "TIS 270",
+     "margin": "16px 0 22px"
+    },
+    {
+     "type": "hymn",
+     "verses": [
+      [
+       "On Jordan’s bank the Baptist’s cry",
+       "announces that the Lord is nigh;",
+       "come then and harken, for he brings",
+       "glad tidings from the King of kings."
+      ],
+      [
+       "Then cleansed be every heart from sin;",
+       "make straight the way for God within;",
+       "prepare we in our hearts a home",
+       "where such a mighty guest may come."
+      ],
+      [
+       "For you are our salvation, Lord,",
+       "our refuge and our great reward;",
+       "without your grace we waste away",
+       "like flowers that wither and decay."
+      ],
+      [
+       "To heal the sick stretch out your hand,",
+       "and bid the fallen sinner stand;",
+       "shine forth, and let your light restore",
+       "earth’s own true loveliness once more."
+      ],
+      [
+       "To him who left the throne of heaven",
+       "to free us all, let praise be given;",
+       "and praise be to the Father done,",
+       "and Holy Spirit, Three in One."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Introduction to Communion",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Holy Communion"
+    },
+    {
+     "type": "h2",
+     "text": "Introduction to Communion"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Come to this table,",
+      "where Christ who is coming",
+      "meets us already in bread and wine."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Here those who wait are fed,",
+      "and we taste the kingdom",
+      "that is drawing near."
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Preface",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "The Thanksgiving Prayer"
+    },
+    {
+     "type": "h2",
+     "text": "Holy Communion"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The Lord be with you.",
+      [
+       "And also with you",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Lift up your hearts.",
+      [
+       "We lift them to the Lord.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Let us give thanks to the Lord our God.",
+      [
+       "It is right to give our thanks and praise.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "It is right to give you thanks,",
+      "God of every age."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "You created the world in love,",
+      "and you keep watch over it",
+      [
+       "through every night.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "When your people were lost in exile,",
+      "you did not abandon them.",
+      "Through prophets you spoke comfort",
+      [
+       "and made a way in the wilderness.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "In Jesus, born of Mary,",
+      "you came to make your home among us,",
+      "and you will come again in glory",
+      "to make all things new.",
+      [
+       "In you we wait with hope.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "So with all who keep watch,",
+      "and with all who long for your coming,",
+      "we give you thanks and praise,",
+      "saying together:",
+      [
+       "Blessed is the One who comes,",
+       "all"
+      ],
+      [
+       "whose light is dawning",
+       "all"
+      ],
+      [
+       "and whose love makes room for all.",
+       "all"
+      ],
+      [
+       "Blessed is our God, forever.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Words of Institution",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "The Thanksgiving Prayer"
+    },
+    {
+     "type": "h2",
+     "text": "Bread"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "On the night of his giving,",
+      "Jesus blessed and broke the bread.",
+      "He shared it with his friends, saying:",
+      "Take and eat.",
+      "This is my body, broken for you.",
+      "As you do this, you are remembering me.",
+      [
+       "Lord my God.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Wine"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "After they had eaten,",
+      "he took the cup of wine,",
+      "gave thanks, and said:",
+      "Drink this, all of you.",
+      "This is my blood of the new covenant,",
+      "poured out for you and for all,",
+      "to reconcile and to heal.",
+      "As you do this, you are remembering me.",
+      [
+       "Lord my God.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Acclamation to Sanctus",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "The Thanksgiving Prayer"
+    },
+    {
+     "type": "h2",
+     "text": "Mystery of Faith"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Let us proclaim the mystery of faith.",
+      [
+       "Christ has died to set us free.",
+       "all"
+      ],
+      [
+       "Christ is risen to make us whole.",
+       "all"
+      ],
+      [
+       "Christ will come again",
+       "all"
+      ],
+      [
+       "with justice and joy.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Come, Holy Spirit,",
+      "rest upon these gifts of bread and wine,",
+      "that they may be for us",
+      "the life of Christ.",
+      [
+       "As we share this meal,",
+       "all"
+      ],
+      [
+       "make us one with each other,",
+       "all"
+      ],
+      [
+       "and one in Christ, our risen Lord",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Gathered with angels and archangels,",
+      "and with every generation",
+      "who has trusted your love,",
+      "we join the hymn of heaven:",
+      [
+       "Holy, holy, holy Lord,",
+       "all"
+      ],
+      [
+       "God of power and might,",
+       "all"
+      ],
+      [
+       "Heaven and earth are full of your glory.",
+       "all"
+      ],
+      [
+       "Praise to you in the highest.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Lord’s Prayer to Invitation",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Holy Communion"
+    },
+    {
+     "type": "h2",
+     "text": "The Lord’s Prayer"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Father, uphold the holiness of your name.",
+       "all"
+      ],
+      [
+       "Bring in your kingdom.",
+       "all"
+      ],
+      [
+       "Give us the bread we need for today.",
+       "all"
+      ],
+      [
+       "Forgive us our sins,",
+       "all"
+      ],
+      [
+       "for we also forgive everyone who has wronged us.",
+       "all"
+      ],
+      [
+       "And save us in times of trial.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "For you are worthy,",
+       "all"
+      ],
+      [
+       "our Lord and God,",
+       "all"
+      ],
+      [
+       "to receive glory and honour and power,",
+       "all"
+      ],
+      [
+       "because you created all things.",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Breaking the Bread"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "We break and share this bread,",
+      "a sign of Christ’s life",
+      "poured out for us.",
+      [
+       "Though we are many, we are made one,",
+       "all"
+      ],
+      [
+       "for we all eat of the one bread.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Invitation to Communion"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The gifts of God for the people of God.",
+      [
+       "Graciously nourish us, O Christ,",
+       "all"
+      ],
+      [
+       "so that we who try to follow you",
+       "all"
+      ],
+      [
+       "may receive food for the journey",
+       "all"
+      ],
+      [
+       "and be bound in solidarity",
+       "all"
+      ],
+      [
+       "with all who walk in your way",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Communion Anthem",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Communion Anthem"
+    },
+    {
+     "type": "h2",
+     "text": "Jesus Christ, Be the Wine of Grace"
+    },
+    {
+     "type": "rubric",
+     "text": "Sung by all",
+     "margin": "16px 0 22px"
+    },
+    {
+     "type": "hymn",
+     "verses": [
+      [
+       "In the singing, in the silence,",
+       "in the hands expectant, open,",
+       "in the blessing, in the breaking,",
+       "in the presence at this table",
+       "Jesus Christ, Jesus Christ,",
+       "be the wine of grace.",
+       "Jesus Christ, Jesus Christ,",
+       "be the bread of peace."
+      ],
+      [
+       "In the question, in the answer,",
+       "in the moment of acceptance,",
+       "in the heart’s cry, in the healing,",
+       "in the circle of your people.",
+       "Jesus Christ, Jesus Christ,",
+       "be the wine of grace.",
+       "Jesus Christ, Jesus Christ,",
+       "be the bread of peace."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Receiving Communion",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Receiving Communion"
+    },
+    {
+     "type": "h2",
+     "text": "Prepare the Way"
+    },
+    {
+     "type": "rubric",
+     "text": "Brian Boniwell",
+     "margin": "16px 0 22px"
+    },
+    {
+     "type": "hymn",
+     "verses": [
+      [
+       "There was a man of God",
+       "whose name was John.",
+       "He came to speak for the Light.",
+       "The voice of one in the wilderness.",
+       "Prepare the way of the Lord.",
+       "Prepare the way of the Lord. ×4"
+      ],
+      [
+       "Mountains and hills",
+       "shall be brought to ground.",
+       "The winding paths be straightened.",
+       "And all mankind shall see his face;",
+       "Prepare the way of the Lord.",
+       "Prepare the way of the Lord. ×4"
+      ],
+      [
+       "He’s the Lamb of God",
+       "and you must follow him.",
+       "Who takes the sin of the world,",
+       "For he has come to give you life;",
+       "Prepare the way of the Lord.",
+       "Prepare the way of the Lord. ×4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Sending Out",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Sending Out God’s People"
+    },
+    {
+     "type": "h2",
+     "text": "Prayer after Communion"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Faithful God,",
+      "you have fed us at your table",
+      "with a foretaste of the kingdom",
+      "that is coming."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Send us out to keep watch,",
+      "to prepare the way,",
+      "to point to your light,",
+      "and to carry your love into the world,",
+      "until Christ comes in glory."
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Gratitude for Communion"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      [
+       "Lord,",
+       "all"
+      ],
+      [
+       "we have broken your bread",
+       "all"
+      ],
+      [
+       "and received your life.",
+       "all"
+      ],
+      [
+       "By the power of your Spirit",
+       "all"
+      ],
+      [
+       "keep us always in your love",
+       "all"
+      ],
+      [
+       "through Jesus Christ our Lord.",
+       "all"
+      ],
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "This Week at St Aidan’s"
+    },
+    {
+     "type": "rubric",
+     "text": "Notices",
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Blessing & Dismissal",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Sending Out God’s People"
+    },
+    {
+     "type": "h2",
+     "text": "Blessing"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "The Lord be with you.",
+      [
+       "And also with you.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "May Christ, for whom we wait,",
+      "keep you awake to his coming,",
+      "give you courage to prepare his way,",
+      "free you to point to his light,",
+      "and make room in you for his love."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "And the blessing of God,",
+      "Father, Son and Holy Spirit,",
+      "be with you always.",
+      [
+       "Amen.",
+       "all"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Dismissal"
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "As we await our coming Saviour,",
+      "go in peace, to love and serve the Lord.",
+      [
+       "In the name of Christ. Amen.",
+       "all"
+      ]
+     ],
+     "margin": "0"
+    }
+   ]
+  },
+  {
+   "label": "Sending Hymn",
+   "blocks": [
+    {
+     "type": "eyebrow",
+     "text": "Sending Hymn"
+    },
+    {
+     "type": "h2",
+     "text": "Christ Is the World’s True Light"
+    },
+    {
+     "type": "rubric",
+     "text": "TIS 238",
+     "margin": "16px 0 22px"
+    },
+    {
+     "type": "hymn",
+     "verses": [
+      [
+       "Christ is the world’s true light,",
+       "its captain of salvation,",
+       "the day-star clear and bright,",
+       "desire of every nation;",
+       "new life, new hope awakes",
+       "for all who own his sway:",
+       "freedom her bondage breaks,",
+       "and night is turned to day."
+      ],
+      [
+       "In Christ all races meet,",
+       "their ancient feuds forgetting,",
+       "the whole round world complete,",
+       "from sunrise to its setting:",
+       "when Christ is throned as Lord",
+       "all shall forsake their fear,",
+       "to ploughshare beat the sword,",
+       "to pruning-hook the spear."
+      ],
+      [
+       "One Lord, in one great name",
+       "unite us all who own you;",
+       "cast out our pride and shame",
+       "that hinder to enthrone you;",
+       "the world has waited long,",
+       "has travailed long in pain;",
+       "to heal its ancient wrong,",
+       "come, Prince of Peace, and reign."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
